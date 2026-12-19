@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "EDX RatioNaut: elemental ratio maps and counting precision for energy-dispersive X-ray spectroscopy"
+version: 1.2.0
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: Lefer
+    given-names: Hugo
+    affiliation: Independent researcher
+keywords:
+  - energy-dispersive X-ray spectroscopy
+  - EDX
+  - elemental mapping
+  - counting statistics
+  - scanning electron microscopy

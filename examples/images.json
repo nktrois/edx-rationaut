@@ -1,0 +1,24 @@
+{
+  "niveau": "A",
+  "cartes": {
+    "Cr": {
+      "fichier": "Cr.png",
+      "canal": "R"
+    },
+    "Fe": {
+      "fichier": "Fe.png",
+      "canal": "G"
+    }
+  },
+  "rapports": [
+    {
+      "x": "Cr",
+      "y": "Fe",
+      "seuil": null
+    }
+  ],
+  "pixel_um": null,
+  "matrice": null,
+  "bloc": 1,
+  "sigma": 0
+}

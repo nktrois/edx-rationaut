@@ -1,0 +1,24 @@
+{
+  "niveau": "B",
+  "cartes": {
+    "Si": {
+      "fichier": "Si.tif"
+    },
+    "Fe": {
+      "fichier": "Fe.csv"
+    }
+  },
+  "rapports": [
+    {
+      "x": "Si",
+      "y": "Fe",
+      "seuil": null
+    }
+  ],
+  "pixel_um": null,
+  "matrice": null,
+  "bloc": 1,
+  "sigma": 0,
+  "min_effectif": 10,
+  "max_relatif": 0.35
+}

@@ -1,0 +1,46 @@
+{
+  "synthetique": true,
+  "niveau": "B",
+  "bloc": 4,
+  "sigma": 0,
+  "pixel_um": 0.2,
+  "matrice": "SYNTHETIQUE_banc/SYNTHETIQUE_matrice.png",
+  "cartes": {
+    "Fe": {
+      "fichier": "SYNTHETIQUE_banc/SYNTHETIQUE_Fe.csv"
+    },
+    "Cr": {
+      "fichier": "SYNTHETIQUE_banc/SYNTHETIQUE_Cr.tif"
+    },
+    "Si": {
+      "fichier": "SYNTHETIQUE_banc/SYNTHETIQUE_Si.tif"
+    },
+    "O": {
+      "fichier": "SYNTHETIQUE_banc/SYNTHETIQUE_O.tif"
+    }
+  },
+  "rapports": [
+    {
+      "x": "Cr",
+      "y": "Fe",
+      "seuil": null
+    },
+    {
+      "x": "Si",
+      "y": "Fe",
+      "seuil": 0.1
+    },
+    {
+      "x": "O",
+      "y": "Fe",
+      "seuil": 0.18
+    }
+  ],
+  "verification": {
+    "coups_bruts": true,
+    "fenetres_independantes": true,
+    "expositions_comparables": true,
+    "alignement_verifie": true,
+    "seuil_predefini": true
+  }
+}

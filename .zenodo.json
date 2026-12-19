@@ -1,0 +1,53 @@
+{
+  "title": "EDX RatioNaut: elemental ratio maps and counting precision for energy-dispersive X-ray spectroscopy",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Lefer, Hugo",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>A browser app (no installation, no upload) and Python tools that divide two elemental EDX maps pixel by pixel and show where the ratio can be trusted. The app can also threshold the ratio, one element or an electron image, then report the area fraction, number and size of the particles. Rendered images give a descriptive ratio only. Raw counts give a propagated uncertainty per pixel, a precision mask and, when its assumptions are stated by the user, a conditional test against a chosen threshold.</p><p>The tools were checked on synthetic maps and on six open datasets, including a NIST glass of certified composition (Lam, 2026; Knapek, 2025; Kozlík, 2024; Donoghue et al., 2025; Zhang et al., 2025; CC BY 4.0). A count ratio is not a concentration ratio: topography, absorption and peak overlap are not corrected, and the background is removed only when a background map is supplied. Exploratory software.</p>",
+  "keywords": [
+    "energy-dispersive X-ray spectroscopy",
+    "EDX",
+    "elemental mapping",
+    "counting statistics",
+    "scanning electron microscopy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15424511",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.21299375",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.13834660",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.17167544",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.17167545",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.17748462",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}
